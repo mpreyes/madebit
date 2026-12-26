@@ -419,7 +419,7 @@ export interface Social {
 
 export const SOCIALS: Social[] = [
   { name: 'Instagram', url: 'https://www.instagram.com/madebit/', icon: 'instagram' },
-  { name: 'TikTok', url: 'https://www.tiktok.com/@madebitmusic', icon: 'tiktok' },
+  { name: 'TikTok', url: 'https://www.tiktok.com/@8bitmadebit', icon: 'tiktok' },
   { name: 'YouTube', url: 'https://www.youtube.com/channel/UCIvz8TjpKD7LWEfOBxW4vFw', icon: 'youtube' },
   { name: 'Spotify', url: SPOTIFY_ARTIST, icon: 'spotify' },
   { name: 'Apple Music', url: 'https://music.apple.com/us/artist/madebit/1604028728', icon: 'applemusic' },
