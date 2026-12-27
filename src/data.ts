@@ -15,7 +15,7 @@ export const BIO = [
   'Madebit is the experimental pop & dance project of songwriter & producer Madelyn Reyes. Based out of Nashville, TN, ' +
     'she enjoys layering synthesizer sounds with world influences paired with catchy pop hooks & lyrics that read like poetry.',
   "She released her debut album AN ALIEN AMONG US in 2023, and continues the party with A MECHANIC'S GUIDE TO THROWING A DANCE PARTY " +
-    'VOL 1 & 2, released Nov 2024 and coming Dec 2026.',
+    'VOL 1 & 2, released Nov 2024 and coming January 2027.',
 ];
 export const STATEMENT = [
   "I'm really inspired by those crazy but fearless artists who stand at the helm of their recordings: those who take on the challenge of " +
