@@ -58,7 +58,7 @@ function Planet({ r, tall, lap, onPick }: { r: Release; tall: boolean; lap: numb
       aria-label={`${r.name}, ${r.kind.toLowerCase()}`}
     >
       {r.art ? <img src={r.art} alt="" draggable={false} onError={hideBroken} /> : <span className="mystery">?</span>}
-      {r.ring && <span className="ring" />}
+      {r.ring && <><span className="ring" /><span className="ring front" /></>}
       <span className="planet-tag">{r.name} · {r.year === 'soon' ? 'COMING SOON' : `${r.kind} · ${r.year}`}</span>
     </button>
   );
