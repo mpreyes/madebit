@@ -59,12 +59,19 @@ function FitRoom({ children }: { children: (ref: React.RefObject<HTMLDivElement>
   );
 }
 
+// Links can open the site on a cartridge: madebit.studio/#emails (or #music, #shop, #mailbox...).
+const cartFromHash = (): CartId | null => {
+  const h = window.location.hash.slice(1).toLowerCase();
+  if (h === 'emails') return 'mailbox';
+  return CARTS.find((c) => c.id === h)?.id ?? null;
+};
+
 export default function App() {
   const [welcome, setWelcome] = useState(() => new URLSearchParams(window.location.search).has('subscribed'));
   useEffect(() => {
     if (welcome) window.history.replaceState(null, '', window.location.pathname + window.location.hash);
   }, [welcome]);
-  const [on, setOn] = useState<CartId | null>(null);
+  const [on, setOn] = useState<CartId | null>(cartFromHash);
   const [dragging, setDragging] = useState(false);
 
   const insert = useCallback((id: CartId | null) => {
@@ -74,6 +81,12 @@ export default function App() {
       return id;
     });
   }, []);
+
+  useEffect(() => {
+    const onHash = () => { const id = cartFromHash(); if (id) insert(id); };
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, [insert]);
 
   // Escape ejects, like a reset button
   useEffect(() => {

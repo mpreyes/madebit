@@ -49,6 +49,8 @@ try {
 // Short links: madebit.studio/<path> forwards to a page hosted elsewhere.
 const REDIRECTS = {
   'endless-faces/storyboard': 'https://claude.ai/artifact/CtE3hJ3aARcdfsaSumDw6S',
+  // opens the site with the Mailbox cartridge already in (see cartFromHash in src/App.tsx)
+  emails: 'https://madebit.studio/#emails',
 };
 for (const [path, url] of Object.entries(REDIRECTS)) {
   await mkdir(`public/${path}`, { recursive: true });
